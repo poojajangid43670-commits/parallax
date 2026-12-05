@@ -1,0 +1,6 @@
+{
+  "name": "PARALLAX",
+  "description": "Evidence-driven project scope intelligence platform for freelancers and small teams. See the scope. Spot the gaps. Align expectations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
